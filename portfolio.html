@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
 <link rel="stylesheet" href="css/style.css" />
+<script defer src="js/projecten.js"></script>
 </head>
 <body class="max-w-8xl mx-auto px-8 py-4 mb-4 text-orange-300">
 
@@ -22,20 +23,34 @@
         <nav class="hidden w-full peer-checked:block md:block md:w-auto">
         <ul class="flex flex-col md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500">Home</a></li>
     <li><a href="portfolio.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg px-4 py-2 border border-orange-500 bg-orange-500 text-white">Portfolio</a></li>
-<li><a href="project.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500">Project</a></li>
 <li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500" >Contact</a></li></ul></nav></header>
+
 <div class="grid gap-4 py-4 md:grid-cols-4">
-        <main class="md:col-span-3">
-          
-                    <h2>Portfolio</h2>
+       <main class="md:col-span-3">
+        <h1 class="font-bold text-2xl mb-4">Projecten</h1>
+<p id="melding" role="status" class="mt-4">Even geduld…</p>
+<div id="lijst" class="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<template id="sjabloon">
+<article class="rounded-lg border p-4">
+    <h2 class="font-bold" data-veld="naam"></h2>
+    <img data-veld="afbeelding" src="images/placeholder.png" alt="" class="h-20 w-full rounded-t-lg object-cover">
+    <h3 class="mt-2 text-lg font-bold" data-veld="titel"></h3>
+    <p class="mt-2" data-veld="samenvatting"></p>
+    <p class="text-sm" data-veld="status"></p>
+    <a data-veld="link" href="#" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm"></a>
+</article>
+</template>
+</div></main>
+
+
+
+        <aside>
+           <h3>Portfolio</h3>
                      <figure class="max-w-8xl">
 <img src="images/placeholder-1200x800.jpg" alt="profiel foto" width="1200" height="800" class="size-60 object-cover rounded-full"/> <figcaption class="mt-2 text-sm text-orange-200 mb-4">Aguinaga Jaak</figcaption>
 
 </figure>
-            <p class="max-w-4xl">Mijn naam is Jaak en ik ben een beginnende IT-student met een grote interesse in technologie en computers. Ik leer momenteel de basis van programmeren, netwerken en softwareontwikkeling en werk graag aan praktische opdrachten om mijn vaardigheden te verbeteren. <br> <br>Ik ben gemotiveerd om nieuwe technologieën te ontdekken, problemen op te lossen en mezelf voortdurend verder te ontwikkelen binnen de IT-sector. Mijn doel is om stap voor stap meer ervaring op te bouwen en uit te groeien tot een betrouwbare IT-professional.!</p>
-        </main>
-        <aside><h3>Aguinaga Jaak</h3>
-            <p>links toevoegen van projecten</p>
+            <p class="max-w-4xl">Mijn naam is Jaak en ik ben een beginnende IT-student met een grote interesse in technologie en computers. Ik leer momenteel de basis van programmeren, netwerken en softwareontwikkeling en werk graag aan praktische opdrachten om mijn vaardigheden te verbeteren. <br> <br>Ik ben gemotiveerd om nieuwe technologieën te ontdekken, problemen op te lossen en mezelf voortdurend verder te ontwikkelen binnen de IT-sector. Mijn doel is om stap voor stap meer ervaring op te bouwen en uit te groeien tot een betrouwbare IT-professional.</p> 
        </aside></div>
         <footer class="border-t py-4 text-orange-300 text-sm">Jaak Aguinaga — student systeem- en netwerkbeheer</footer>
 </body>
