@@ -10,42 +10,87 @@
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
  <link rel="stylesheet" href="css/tailwind.css">   
 <link rel="stylesheet" href="css/style.css" />
+<script defer src="js/script.js"></script>
+
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.png" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#fe672c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@custom-variant dark (&:where(.dark, .dark *));
+@layer base {
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }}
+</style>
+<script defer src="js/dark-mode.js"></script>
 </head>
-<body class="max-w-8xl mx-auto px-8 py-4 mb-4 text-orange-300">
+<body class="max-w-8xl mx-auto px-8 py-4 mb-4 bg-[#242020] text-orange-300 dark:bg-black dark:text-[#FF4500]">
 
 <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
 
     <header class="flex flex-wrap gap-3 justify-between flex-row items-center py-4 border-b">
-        <h1 class="text-orange-300 hover:text-white">Jaak Aguinaga</h1>
+        <h1 class="hover:text-white">Jaak Aguinaga</h1>
          <input type="checkbox" id="menu-knop" class="peer sr-only" />
 <label for="menu-knop" class="cursor-pointer rounded-lg bg-orange-500 border border-orange-500 text-white px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+
          <nav class="hidden w-full peer-checked:block md:block md:w-auto">
         <ul class="flex flex-col md:flex-row md:gap-2"><li><a href="index.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg px-4 py-2 border border-orange-500 bg-orange-500 text-white">Home</a></li>
-    <li><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500">Portfolio</a></li>
-<li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500" >Contact</a></li></ul></nav></header>
+    <li><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Portfolio</a></li>
+<li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700" >Contact</a></li>
+<button type="button" id="modus-knop"
+class="rounded-lg bg-black px-3 py-1 text-sm text-white hover:bg-gray-900 dark:bg-white dark:text-black dark:hover:bg-gray-200 focus-visible:outline-2
+focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
+</ul></nav></header>
 <div class="grid gap-4 py-4 md:grid-cols-4">
         <main class="md:col-span-3">
-            <section>
+            <section class="mb-4">
                 <article>
-                    <section class="bg-[url(../images/bg-home.webp)] bg-cover bg-center bg-gray-400 bg-blend-multiply px-6 py-16 text-center rounded-lg" alt="background home">
+                    <section class="bg-[url('./images/bg-home.webp')] bg-cover bg-center bg-gray-400 bg-blend-multiply px-16 py-16 text-center rounded-lg" alt="background home">
                     <h2 class="text-4xl font-bold text-white">Jaak Aguinaga</h2>
                     <p class="text-white">Student systeem- en netwerkbeheer</p>
                 </article>
             </section>
+
+            <div class="flex flex-col gap-4 max-w-2xl space-y-4 mt-2">
+                     <figure class="max-w-8xl">
+<img src="images/placeholder.webp" alt="profiel foto" width="1200" height="800" class="size-60 object-cover rounded-full"/> <figcaption class="mt-2 text-sm mb-4">Aguinaga Jaak</figcaption>
+
+</figure>
+            <p>Mijn naam is Jaak en ik ben een beginnende IT-student met een grote interesse in technologie en computers. Ik leer momenteel de basis van programmeren, netwerken en softwareontwikkeling en werk graag aan praktische opdrachten om mijn vaardigheden te verbeteren.</p> 
+            <p>Ik ben gemotiveerd om nieuwe technologieën te ontdekken, problemen op te lossen en mezelf voortdurend verder te ontwikkelen binnen de IT-sector. Mijn doel is om stap voor stap meer ervaring op te bouwen en uit te groeien tot een betrouwbare IT-professional.</p>
+            <p>Tijdens dit traject ontwikkel ik zowel technische als professionele vaardigheden die nodig zijn om systemen en netwerken te ontwerpen, beheren, beveiligen en optimaliseren.</p>
+
+            <p>Ik leer werken met verschillende besturingssystemen, waaronder Linux en Windows Server, waarbij ik systemen installeer, configureer en beheer. Daarnaast verdiep ik mij in computerhardware, virtualisatie, automatisatie, monitoring en troubleshooting. Op netwerkvlak leer ik hoe IPv4- en IPv6-netwerken functioneren, hoe routers en switches worden geconfigureerd en hoe veilige, schaalbare en betrouwbare netwerkomgevingen worden opgebouwd.</p>
+
+            <p>Ook programmeervaardigheden komen uitgebreid aan bod. Ik leer programmeerlogica toepassen en infrastructuurtaken automatiseren met scripting. Daarbij ontwikkel ik vaardigheden zoals debugging, testing, versiebeheer en het schrijven van kwalitatieve en onderhoudbare code.</p>
+
+            <p>Verder maak ik kennis met webtechnologieën en databanken. Ik leer websites ontwikkelen met HTML, CSS en JavaScript en werk met relationele databanken en SQL om gegevens efficiënt te beheren en te verwerken.</p>
+
+            <p>Een belangrijk onderdeel van de opleiding is cybersecurity. Hierbij verdiep ik mij in onderwerpen zoals authenticatie, autorisatie, cryptografie, firewalls, beveiligingscontroles en het detecteren en beperken van veiligheidsrisico's.</p>
+
+            <p>Naast technische kennis werk ik ook aan professionele competenties. Ik leer projectmatig werken, plannen, documenteren, rapporteren, presenteren en samenwerken in teamverband. Tijdens Learn@Work en werkplekleren doe ik praktijkervaring op in een professionele omgeving, waar ik gebruikers ondersteun, systemen beheer, procedures toepas, feedback verwerk en mijn professionele houding verder ontwikkel.</p>
+
+            <p>Doorheen dit traject wil ik uitgroeien tot een veelzijdige systeem- en netwerkbeheerder die technische expertise combineert met sterke communicatie-, samenwerkings- en probleemoplossende vaardigheden.</p>
+            </div>
         </main>
+
         <aside><h3>Links naar projecten</h3>
-        <a data-veld="link" href="project1-webwiz.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 1</a>
+        <a data-veld="link" href="project1-webwiz.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 1</a>
         <br>
-        <a data-veld="link" href="project2.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 2</a>
+        <a data-veld="link" href="project2.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 2</a>
         <br>
-        <a data-veld="link" href="project3.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 3</a>
+        <a data-veld="link" href="project3.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 3</a>
         <br>
-        <a data-veld="link" href="project4.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 4</a>
+        <a data-veld="link" href="project4.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 4</a>
         <br>
-        <a data-veld="link" href="project5.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 5</a>
+        <a data-veld="link" href="project5.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 5</a>
         <br>
-        <a data-veld="link" href="project6.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 6</a>
+        <a data-veld="link" href="project6.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 6</a>
         </aside></div>
-        <footer class="border-t py-4 text-orange-300 text-sm">Jaak Aguinaga — student systeem- en netwerkbeheer</footer>
+
+<footer class="border-t py-4 text-sm"><p><small>&copy; <span data-jaar></span> Jaak Aguinaga — student systeem- en netwerkbeheer</small></p></footer>
 </body>
 </html>

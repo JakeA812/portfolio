@@ -16,19 +16,40 @@ integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
 integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script defer src="js/kaart.js"></script>
+<script defer src="js/script.js"></script>
+
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.png" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#fe672c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@custom-variant dark (&:where(.dark, .dark *));
+@layer base {
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+}
+</style>
+<script defer src="js/dark-mode.js"></script>
 </head>
-<body class="max-w-8xl mx-auto px-8 py-4 mb-4 text-orange-300">
+<body class="max-w-8xl mx-auto px-8 py-4 mb-4 bg-[#242020] text-orange-300 dark:bg-black dark:text-[#FF4500]">
 
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
 
 <header class="flex flex-wrap gap-3 justify-between flex-row items-center py-4 border-b">
-    <h1 class="text-orange-300 hover:text-white">Jaak Aguinaga</h1>
+    <h1 class="hover:text-white">Jaak Aguinaga</h1>
    <input type="checkbox" id="menu-knop" class="peer sr-only" />
 <label for="menu-knop" class="cursor-pointer rounded-lg bg-orange-500 border border-orange-500 text-white px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
     <nav class="hidden w-full peer-checked:block md:block md:w-auto">
-        <ul class="flex flex-col md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500">Home</a></li>
-    <li><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500">Portfolio</a></li>
-<li><a href="contact.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg px-4 py-2 border border-orange-500 bg-orange-500 text-white" >Contact</a></li></ul></nav></header>
+        <ul class="flex flex-col md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Home</a></li>
+    <li><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Portfolio</a></li>
+<li><a href="contact.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg px-4 py-2 border border-orange-500 bg-orange-500 text-white" >Contact</a></li>
+<button type="button" id="modus-knop"
+class="rounded-lg bg-black px-3 py-1 text-sm text-white hover:bg-gray-900 dark:bg-white dark:text-black dark:hover:bg-gray-200 focus-visible:outline-2
+focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
+</ul></nav></header>
 
 <div class="grid gap-4 py-4 md:grid-cols-4">
 <main class="md:col-span-3">
@@ -64,15 +85,15 @@ aria-describedby="bericht-hulp" class="mt-1 w-full rounded-lg border border-4 bo
 py-2"></textarea>
 
 
-<button type="submit" class="inline-flex items-center gap-2 rounded-lg bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700">Verstuur</button><p class="mt-1 mb-4 text-sm text-orange-200 mt-2">Ik gebruik je gegevens enkel om je te antwoorden.</p></div></form>
+<button type="submit" class="inline-flex items-center gap-2 rounded-lg bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 dark:bg-orange-700 dark:border-orange-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700">Verstuur</button><p class="mt-1 mb-4 text-sm text-orange-200 mt-2">Ik gebruik je gegevens enkel om je te antwoorden.</p></div></form>
 </main>
 
-        <aside class="mx-auto max-w-2xl p-6"><h3 class="mb-4">Contactgegevens</h3> <a href="mailto:s145547@ap.be" class="inline-flex items-center gap-2 rounded-lg bg-orange-500 px-4 py-2 text-white hover:bg-orange-300">
+        <aside class="mx-auto max-w-2xl p-6"><h3 class="mb-4">Contactgegevens</h3> <a href="mailto:s145547@ap.be" class="inline-flex items-center gap-2 rounded-lg bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 dark:bg-orange-700 dark:border-orange-700">
 <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24"><title>envelope-alt</title><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m-8.61 10.79c.18.14.4.21.61.21s.43-.07.61-.21l1.55-1.21L18.58 18H5.41l4.42-4.42l1.55 1.21ZM20 6v.51l-8 6.22l-8-6.22V6zm0 3.04v7.54l-4.24-4.24zm-11.76 3.3L4 16.58V9.04zM20 18"/></svg>Stuur me een mail</a> 
 <p class="mt-1 mb-4 text-xs text-orange-200 mt-2">Met het verzenden van dit formulier gaat u akkoord met de verwerking van uw gegevens conform onze Privacyverklaring.</p>
-<div id="kaart" class="relative z-0 mt-4 rounded-lg"></div>
+<div id="kaart" class="relative z-0 mt-4 h-80 rounded-lg"></div>
 </aside></div>
 
-        <footer class="border-t py-4 text-orange-300 text-sm">Jaak Aguinaga — student systeem- en netwerkbeheer</footer>
+<footer class="border-t py-4 text-sm"><p><small>&copy; <span data-jaar></span> Jaak Aguinaga — student systeem- en netwerkbeheer</small></p></footer>
 </body>
 </html>

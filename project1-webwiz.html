@@ -10,42 +10,94 @@
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tailwind.css">  
 <link rel="stylesheet" href="css/style.css" />
+<script defer src="js/script.js"></script>
+
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon.png" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#fe672c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@custom-variant dark (&:where(.dark, .dark *));
+@layer base {
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+}
+</style>
+<script defer src="js/dark-mode.js"></script>
 </head>
-<body class="max-w-8xl mx-auto px-8 py-4 mb-4 text-orange-300">
+<body class="max-w-8xl mx-auto px-8 py-4 mb-4 bg-[#242020] text-orange-300 dark:bg-black dark:text-[#FF4500]">
 
 <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
 
     <header class="flex flex-wrap gap-3 justify-between flex-row items-center py-4 border-b">
-        <h1 class="text-orange-300 hover:text-white">Jaak Aguinaga</h1>
+        <h1 class="hover:text-white">Jaak Aguinaga</h1>
          <input type="checkbox" id="menu-knop" class="peer sr-only" />
 <label for="menu-knop" class="cursor-pointer rounded-lg bg-orange-500 border border-orange-500 text-white px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
         <nav class="hidden w-full peer-checked:block md:block md:w-auto">
-        <ul class="flex flex-col md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500">Home</a></li>
-    <li><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500">Portfolio</a></li>
+        <ul class="flex flex-col md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Home</a></li>
+    <li><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Portfolio</a></li>
 <li><a href="project1-webwiz.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg px-4 py-2 border border-orange-500 bg-orange-500 text-white">Project 1</a></li>
-<li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500" >Contact</a></li></ul></nav></header>
+<li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700" >Contact</a></li>
+<button type="button" id="modus-knop"
+class="rounded-lg bg-black px-3 py-1 text-sm text-white hover:bg-gray-900 dark:bg-white dark:text-black dark:hover:bg-gray-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
+</ul></nav></header>
 
 <div class="grid gap-4 py-4 md:grid-cols-4">
-        <main class="md:col-span-3">
-<section class="max-w-4xl mx-auto">
-<h2 class="mb-4 text-2xl font-bold">Webwiz</h2>
-<article class="overflow-hidden rounded-lg border border-gray-200 bg-orange-200 shadow-sm">
-<img src="images/cables-pexels.jpg" alt="foto van project 1: Webwiz" width="1200" height="800" class="aspect-video w-full object-cover"/>
-<div class="p-4"><h3 class="mb-1 text-xl text-gray-800 font-semibold">Webwiz</h3>
-<p class="leading-relaxed text-black">In deze simulatie gaat Webwiz verhuizen naar een nieuwe kantoorlocatie en heeft een netwerk nodig voor 24 medewerkers. Het netwerk moet 20 desktops, 10 laptops, 24 VoIP-telefoons, 6 printers, 2 servers en 8 badgelezers ondersteunen. Er wordt gebruikgemaakt van een core switch, access switches, wifi via access points en VLAN's om het netwerk overzichtelijk en veilig te organiseren. De servers worden in een beveiligde serverruimte geplaatst en alle eindapparaten zijn single-homed aangesloten. Daarnaast moet het netwerk schaalbaar zijn zodat uitbreiding naar andere verdiepingen later mogelijk blijft. Hiervoor maakten we een aankooplijst, bekapelingsplan, patch plan en de rack lay-out.</p></div></article></section>
-        </main>
-        <aside><h4>links naar projecten</h4>
+<main class="md:col-span-3">
+<h1 class="text-2xl font-bold">WebWiz</h1>
+<p class="mt-2">In deze simulatie gaat Webwiz verhuizen naar een nieuwe kantoorlocatie en heeft een netwerk nodig voor 24 medewerkers. Het netwerk moet 20 desktops, 10 laptops, 24 VoIP-telefoons, 6 printers, 2 servers en 8 badgelezers ondersteunen. Er wordt gebruikgemaakt van een core switch, access switches, wifi via access points en VLAN's om het netwerk overzichtelijk en veilig te organiseren. De servers worden in een beveiligde serverruimte geplaatst en alle eindapparaten zijn single-homed aangesloten. Daarnaast moet het netwerk schaalbaar zijn zodat uitbreiding naar andere verdiepingen later mogelijk blijft. Hiervoor maakten we een aankooplijst, bekapelingsplan, patch plan en de rack lay-out.</p>
+<section aria-labelledby="slideshow-titel" class="mt-6">
+<h2 id="slideshow-titel" class="text-xl font-bold">Schuif door de afbeeldingen of kies er één.</h2>
+<div tabindex="0" role="region" aria-label="Schermafbeeldingen van WebWiz"
+class="mt-4 flex snap-x snap-mandatory overflow-x-auto scroll-smooth
+rounded-lg border motion-reduce:scroll-auto focus-visible:outline-2 focus-
+visible:outline-offset-2 focus-visible:outline-blue-700">
+<figure id="dia-1" class="w-full shrink-0 snap-center">
+<img src="images/cables-pexels.webp" alt="Foto van project webwiz"
+width="1200" height="675" class="aspect-video w-full object-cover">
+<figcaption class="p-3 text-sm">Dia 1 van 3: Webwiz</figcaption>
+</figure>
+<figure id="dia-2" class="w-full shrink-0 snap-center">
+<img src="images/Bekabelingsplan-webwiz.webp" alt="Bekabelingsplan" loading="lazy"
+width="1200" height="675" class="aspect-video w-full object-cover shrink-0">
+<figcaption class="p-3 text-sm">Dia 2 van 3: Bekabelingsplan</figcaption>
+</figure>
+<figure id="dia-3" class="w-full shrink-0 snap-center">
+<img src="images/Patchplan-webwiz.webp" alt="Patchplan" loading="lazy"
+width="1200" height="675" class="aspect-video w-full object-cover shrink-0">
+<figcaption class="p-3 text-sm">Dia 3 van 3: Patchplan</figcaption>
+</figure>
+</div>
+<nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
+<a href="#dia-1" class="flex size-10 items-center justify-center rounded-full hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia
+</span>1</a>
+<a href="#dia-2" class="flex size-10 items-center justify-center rounded-full hover:bg-gray-300 focus-visible:outline-2 focus-
+visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia
+</span>2</a>
+<a href="#dia-3" class="flex size-10 items-center justify-center rounded-full hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia
+</span>3</a>
+</nav>
+</section>
+</main>
+
+
+        <aside><h3>links naar projecten</h3>
         <a href="project1-webwiz.html" aria-current="page" class="cursor-pointer mt-3 inline-block text-orange-200 text-sm">>Project 1</a><br>
-        <a href="project2.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 2</a>
+        <a href="project2.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 2</a>
         <br>
-        <a href="project3.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 3</a>
+        <a href="project3.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 3</a>
         <br>
-        <a href="project4.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 4</a>
+        <a href="project4.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 4</a>
         <br>
-        <a href="project5.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 5</a>
+        <a href="project5.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 5</a>
         <br>
-        <a href="project6.html" class="cursor-pointer mt-3 inline-block text-orange-100 text-sm">>Project 6</a>
+        <a href="project6.html" class="cursor-pointer mt-3 inline-block hover:text-orange-200 text-sm">>Project 6</a>
         </aside></div>
-        <footer class="border-t py-4 text-orange-300 text-sm">Jaak Aguinaga — student systeem- en netwerkbeheer</footer>
+        
+<footer class="border-t py-4 text-sm"><p><small>&copy; <span data-jaar></span> Jaak Aguinaga — student systeem- en netwerkbeheer</small></p></footer>
 </body>
 </html>
+

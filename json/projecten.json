@@ -5,7 +5,7 @@
 "titel": "Webwiz",
 "status": "status: voltooid",
 "samenvatting": "Deze opdracht gaat over het ontwerpen van een volledig, veilig en toekomstgericht bedrijfsnetwerk voor de nieuwe kantoorlocatie van Webwiz.",
-"afbeelding": "images/cables-pexels.jpg",
+"afbeelding": "images/cables-pexels.webp",
 "alt": "Foto van kabels dat gaat over het project webwiz",
 "link": "project1-webwiz.html"
 },
@@ -14,7 +14,7 @@
 "titel": "titel",
 "status": "status: actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder-1200x800.jpg",
+"afbeelding": "images/placeholder.webp",
 "alt": "Foto van project 2",
 "link": "project2.html"
 },
@@ -23,7 +23,7 @@
 "titel": "titel",
 "status": "status: actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder-1200x800.jpg",
+"afbeelding": "images/placeholder.webp",
 "alt": "Foto van project 3",
 "link": "project3.html"
 },
@@ -32,7 +32,7 @@
 "titel": "titel",
 "status": "status: actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder-1200x800.jpg",
+"afbeelding": "images/placeholder.webp",
 "alt": "Foto van project 4",
 "link": "project4.html"
 },
@@ -41,8 +41,7 @@
 "titel": "titel",
 "status": "status: actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder-1200x800.jpg",
-"alt": "Foto van project 5",
+"afbeelding": "images/placeholder.webp",
 "link": "project5.html"
 },
 {
@@ -50,7 +49,7 @@
 "titel": "titel",
 "status": "status: actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder-1200x800.jpg",
+"afbeelding": "images/placeholder.webp",
 "alt": "Foto van project 6",
 "link": "project6.html"
 }
