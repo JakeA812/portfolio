@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/tailwind.css">
 <link rel="stylesheet" href="css/style.css" />
 <script defer src="js/projecten.js"></script>
+<script defer src="js/api.js"></script>
 <script defer src="js/script.js"></script>
 
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -34,18 +35,20 @@ html.dark { color-scheme: dark; }
     <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
 
     <header class="flex flex-wrap gap-3 justify-between flex-row items-center py-4 border-b">
-        <h1 class="hover:text-white">Jaak Aguinaga</h1>
+<a href="index.html" class="flex items-center gap-3">
+    <img src="favicon.png" alt="Logo" class="h-10 w-auto rounded-full">
+    <span class="text-xl font-bold">Jaak Aguinga</span></a>
         <input type="checkbox" id="menu-knop" class="peer sr-only" />
 <label for="menu-knop" class="cursor-pointer rounded-lg bg-orange-500 border border-orange-500 text-white px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
         <nav class="hidden w-full peer-checked:block md:block md:w-auto">
-        <ul class="flex flex-col md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Home</a></li>
+        <ul class="flex flex-col items-end gap-2 md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Home</a></li>
     <li><a href="portfolio.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg px-4 py-2 border border-orange-500 bg-orange-500 text-white">Portfolio</a></li>
 <li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700" >Contact</a></li>
-<button type="button" id="modus-knop"
-class="rounded-lg bg-black px-3 py-1 text-sm text-white hover:bg-gray-900 dark:bg-white dark:text-black dark:hover:bg-gray-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
+<li><button type="button" id="modus-knop" class="flex h-12 w-12 items-center justify-center self-end rounded-full cursor-pointer bg-black text-white dark:bg-white dark:text-black"><svg id="maan-icoon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6 block dark:hidden"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" /></svg><svg id="zon-icoon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden h-6 w-6 dark:block"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+</svg></button></li>
 </ul></nav></header>
 
-<div class="grid gap-4 py-4 md:grid-cols-4">
+<div class="grid gap-4 py-4 lg:grid-cols-4">
        <main class="md:col-span-3">
         <h1 class="font-bold text-2xl mb-4">Projecten</h1>
 <p id="melding" role="status" class="mt-4">Even geduld…</p>
@@ -57,7 +60,7 @@ class="rounded-lg bg-black px-3 py-1 text-sm text-white hover:bg-gray-900 dark:b
     <h3 class="mt-2 text-lg font-bold" data-veld="titel"></h3>
     <p class="mt-2" data-veld="samenvatting"></p>
     <p class="text-sm" data-veld="status"></p>
-    <a data-veld="link" href="#" class="cursor-pointer mt-3 inline-block text-orange-100 hover:text-orange-600 text-sm"></a>
+    <a data-veld="link" href="#" class="cursor-pointer underline mt-3 inline-block text-orange-100 hover:text-orange-600 text-sm"></a>
 </article>
 </template>
 </div></main>
@@ -67,8 +70,15 @@ class="rounded-lg bg-black px-3 py-1 text-sm text-white hover:bg-gray-900 dark:b
         <aside>
             <h4 class="font-bold text-2xl">Over mijn projecten</h4>
             <p>Hier vindt u een overzicht van mijn voltooide en lopende projecten binnen systeem- en netwerkbeheer.</p>
+
+<section class="rounded-lg border border-orange-500 p-6 mt-6">
+    <h5 class="mb-4 text-xl font-bold">Jouw publiek IP-adres:</h5>
+<p id="ip-melding">Laden...</p>
+<p id="ip-adres" class="text-2xl font-bold text-orange-500 mb-2"></p>
+<p>Met deze API wordt jouw publieke IP-adres in realtime opgehaald. Dit toont hoe webapplicaties externe gegevens kunnen opvragen en weergeven.</p>
+</section>
        </aside></div>
-       
+
 <footer class="border-t py-4 text-sm"><p><small>&copy; <span data-jaar></span> Jaak Aguinaga — student systeem- en netwerkbeheer</small></p></footer>
 </body>
 </html>
