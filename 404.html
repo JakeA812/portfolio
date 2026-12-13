@@ -4,30 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>404 pagina</title>
-<link rel="icon" href="https://jaak-aguinaga.netlify.app/favicon.png" type="favicon.png">
+<link rel="icon" href="https://jaak-aguinaga.netlify.app/images/favicon.png" type="images/favicon.png">
 <link rel="stylesheet" href="https://jaak-aguinaga.netlify.app/css/tailwind.css">
 <script defer src="https://jaak-aguinaga.netlify.app/js/dark-mode.js"></script>
-<script defer src="js/script.js"></script>
+<script defer src="https://jaak-aguinaga.netlify.app/js/script.js"></script>
+<script defer src="https://jaak-aguinaga.netlify.app/js/fortunecookie.js"></script>
 
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="favicon.png" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="https://jaak-aguinaga.netlify.app/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="https://jaak-aguinaga.netlify.app/images/favicon.png" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://jaak-aguinaga.netlify.app/images/apple-touch-icon.png">
 <meta name="theme-color" content="#fe672c" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-[#242020] text-orange-300 dark:bg-black dark:text-[#FF4500]">
+<body class="bg-white text-[#FF4500] dark:bg-[#242020] dark:text-orange-300">
 <main class="mx-auto max-w-xl p-6">
 <h1 class="text-3xl font-bold">Deze pagina bestaat niet</h1>
 <p class="mt-4">Het adres dat je intikte, klopt
 niet meer of heeft nooit bestaan. Geen zorgen: hieronder vind je de weg terug.</p>
-<ul class="mt-4 list-disc pl-6">
-<li><a href="https://jaak-aguinaga.netlify.app/" class="underline text-orange-200">Naar de startpagina</a></li>
-<li><a href="https://jaak-aguinaga.netlify.app/portfolio.html" class="underline text-orange-200">Naar mijn projecten</a></li>
-<li><a href="https://jaak-aguinaga.netlify.app/contact.html" class="underline text-orange-200">Contact opnemen</a></li>
+<ul class="mt-6 space-y-3">
+<li><a href="https://jaak-aguinaga.netlify.app/" class="underline hover:text-orange-500">Naar de startpagina</a></li>
+<li><a href="https://jaak-aguinaga.netlify.app/portfolio.html" class="underline hover:text-orange-500">Naar mijn projecten</a></li>
+<li><a href="https://jaak-aguinaga.netlify.app/contact.html" class="underline hover:text-orange-500">Contact opnemen</a></li>
 </ul>
+
+<section class="text-center mt-8">
+    <h2 class="text-2xl font-bold mb-4"> Fortune Cookie</h2>
+    <button id="cookieBtn">
+        <img src="https://jaak-aguinaga.netlify.app/images/fortunecookie.webp" alt="Fortune Cookie" width="1200" height="800" class="w-32 h-32 object-cover cursor-pointer hover:scale-110 transition">
+    </button>
+    <p id="fortune" class="mt-6 text-lg font-bold text-orange-500 min-h-[3rem]"> Klik op het koekje!</p>
+</section>
 </main>
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br>
 <footer class="border-t py-4 text-sm"><p><small>&copy; <span data-jaar></span> Jaak Aguinaga — student systeem- en netwerkbeheer</small></p></footer>
 </body>
 </html>

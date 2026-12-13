@@ -16,6 +16,7 @@ const kaartje = sjabloon.content.cloneNode(true);
 const afbeelding = kaartje.querySelector('[data-veld="afbeelding"]');
 afbeelding.src = project.afbeelding;
 afbeelding.alt = project.alt;
+kaartje.querySelector('[data-veld="bron"]').textContent = project.bron;
 kaartje.querySelector('[data-veld="naam"]').textContent = project.naam;
 kaartje.querySelector('[data-veld="samenvatting"]').textContent = project.samenvatting;
 kaartje.querySelector('[data-veld="titel"]').textContent = project.titel;

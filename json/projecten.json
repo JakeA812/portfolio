@@ -6,34 +6,38 @@
 "status": "status: voltooid",
 "samenvatting": "Deze simulatie gaat over het ontwerpen van een volledig, veilig en toekomstgericht bedrijfsnetwerk voor de nieuwe kantoorlocatie van Webwiz.",
 "afbeelding": "images/cables-pexels.webp",
-"alt": "Foto van kabels dat gaat over het project webwiz",
-"link": "project1-webwiz.html"
+"alt": "WebWiz-netwerk met aangesloten netwerkkabels op een patchpaneel voor het beheren van netwerkverbindingen.",
+"bron": "Bron: pexels",
+"link": "1-webwiz.html"
 },
 {
 "naam": "Project 2",
 "titel": "Server",
 "status": "status: voltooid",
 "samenvatting": "In dit project heb ik een oude laptop omgebouwd tot een Ubuntu-server waarop SSH en Docker zijn geïnstalleerd. Zo kon ik mijn kennis van serverbeheer en Linux in de praktijk toepassen en ervaring opdoen met het beheren en monitoren van projecten.",
-"afbeelding": "images/server-laptop.jpg",
-"alt": "Foto van een laptop voor serverbeheer",
-"link": "project2-server.html"
+"afbeelding": "images/server-laptop.webp",
+"alt": "Laptop met terminalvenster en servercommando's die het beheer en de configuratie van een Linux-server weergeven.",
+"bron": "Bron: pexels",
+"link": "2-serverbeheer.html"
 },
 {
 "naam": "Project 3",
 "titel": "Applicatie",
 "status": "status: actief",
 "samenvatting": "Voor dit project ontwikkel ik een mediaserver op Ubuntu Server die dvd's kan uitlezen en afspelen via een webinterface. Momenteel werkt deze functionaliteit al, terwijl ik verder werk aan ondersteuning voor mobiele apparaten, tablets en smart-tv's.",
-"afbeelding": "images/app-laptop.jpg",
-"alt": "Foto van project 3",
-"link": "project3-app.html"
+"afbeelding": "images/app-laptop.webp",
+"alt": "Laptop met mediatoepassing op de voorgrond en televisie met streamingdiensten die het streamen van media naar verschillende apparaten weergeven.",
+"bron": "Bron: pexels",
+"link": "3-applicatie.html"
 },
 {
 "naam": "Project 4",
 "titel": "In progress",
 "status": "status: niet actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder.webp",
-"alt": "Foto van project 4",
+"afbeelding": "images/inprogress.webp",
+"alt": "Verkeersbord met een werkend figuur naast een hoop aarde als symbool voor een project dat nog in ontwikkeling is.",
+"bron": "Bron: pexels",
 "link": "project4.html"
 },
 {
@@ -41,7 +45,9 @@
 "titel": "In progress",
 "status": "status: niet actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder.webp",
+"afbeelding": "images/inprogress.webp",
+"alt": "Verkeersbord met een werkend figuur naast een hoop aarde als symbool voor een project dat nog in ontwikkeling is.",
+"bron": "Bron: pexels",
 "link": "project5.html"
 },
 {
@@ -49,8 +55,9 @@
 "titel": "In progress",
 "status": "status: niet actief",
 "samenvatting": "De nieuwste projecten komen weldra online.",
-"afbeelding": "images/placeholder.webp",
-"alt": "Foto van project 6",
+"afbeelding": "images/inprogress.webp",
+"alt": "Verkeersbord met een werkend figuur naast een hoop aarde als symbool voor een project dat nog in ontwikkeling is.",
+"bron": "Bron: pexels",
 "link": "project6.html"
 }
 ]}

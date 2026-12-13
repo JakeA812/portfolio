@@ -5,82 +5,135 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jaak Aguinaga — portfolio van een student systeem- en netwerkbeheer - Home</title>
     <meta name="description" content="Portfolio van Jaak Aguinaga, student systeem- en netwerkbeheer. Bekijk mijn projecten en neem contact op.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:site_name" content="Jaak Aguinaga">
+<meta property="og:title" content="Jaak Aguinafa — portfolio van een student systeem- en netwerkbeheer">
+<meta property="og:description" content="Bekijk mijn projecten rond webservers, netwerken en websites, en neem contact op voor een stage.">
+<meta property="og:url" content="https://jaak-aguinaga.netlify.app/">
+<meta property="og:image" content="https://jaak-aguinaga.netlify.app/images/opengraph.jpg">
+<meta property="og:image:alt" content="Jaak Aguinaga, student systeem- en netwerkbeheer, Home afbeelding">
+<meta name="twitter:card" content="summary_large_image">
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
  <link rel="stylesheet" href="css/tailwind.css">   
 <link rel="stylesheet" href="css/style.css" />
 <script defer src="js/shortcuts.js"></script>
 <script defer src="js/script.js"></script>
+<script defer src="js/menu.js"></script>
+<link rel="canonical" href="https://jaak-aguinaga.netlify.app/">
 
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="favicon.png" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="images/favicon.png" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta name="theme-color" content="#fe672c" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<style type="text/tailwindcss">
-@custom-variant dark (&:where(.dark, .dark *));
-@layer base {
-html { color-scheme: light; }
+<style type="text/tailwindcss"> @custom-variant dark (&:where(.dark, .dark *));
+@layer base {html { color-scheme: light; }
 html.dark { color-scheme: dark; }}
 </style>
 <script defer src="js/dark-mode.js"></script>
-</head>
-<body class="max-w-8xl mx-auto px-8 py-4 mb-4 bg-[#242020] text-orange-300 dark:bg-black dark:text-[#FF4500]">
 
-<a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar de inhoud</a>
+<script type="application/ld+json">
+{"@context": "https://schema.org",
+"@type": "Person",
+"name": "Jaak Aguinaga",
+"url": "https://jaak-aguinaga.netlify.app/",
+"jobTitle": "Student systeem- en netwerkbeheer",
+"affiliation": {
+"@type": "CollegeOrUniversity",
+"name": "AP Hogeschool"},
+"knowsAbout": ["netwerkbeheer", "webservers", "webtechnologie"],
+"sameAs": ["https://github.com/JakeA812/portfolio"]}
+</script>
+</head>
+<body class="max-w-8xl mx-auto px-8 py-4 mb-4 bg-white text-[#FF4500] dark:bg-[#242020] dark:text-orange-300">
+
+<a href="index.html" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar Home</a>
+<a href="portfolio.html" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar Portfolio</a>
+<a href="contact.html" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar Contact</a>
 
     <header class="flex flex-wrap gap-3 justify-between flex-row items-center py-4 border-b">
 <a href="index.html" class="flex items-center gap-3">
-    <img src="favicon.png" alt="Logo" class="h-10 w-auto rounded-full">
-    <span class="text-xl font-bold">Jaak Aguinga</span></a>
+    <img src="images/favicon.png" alt="Logo" width="1200" height="800" class="h-10 w-auto rounded-full">
+    <span class="text-xl font-bold">Jaak Aguinaga</span></a>
          <input type="checkbox" id="menu-knop" class="peer sr-only" />
-<label for="menu-knop" class="cursor-pointer rounded-lg bg-orange-500 border border-orange-500 hover:bg-orange-300 text-white px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+<label for="menu-knop" class="cursor-pointer rounded-lg bg-orange-700 border border-orange-700 hover:bg-orange-300 text-white px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
          <nav class="hidden w-full peer-checked:block md:block md:w-auto">
-        <ul class="flex flex-col items-end gap-2 md:flex-row md:gap-2"><li><a href="index.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg px-4 py-2 border border-orange-500 bg-orange-500 text-white">Home</a></li>
-    <li><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700">Portfolio</a></li>
-<li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg bg-orange-300 px-4 py-2 text-white border border-orange-300 hover:bg-orange-500 dark:bg-orange-700 dark:border-orange-700" >Contact</a></li>
+        <ul class="flex flex-col items-end gap-2 md:flex-row md:gap-2"><li><a href="index.html" aria-current="page" class="block inline-flex items-center gap-2 rounded-lg dark:bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 bg-orange-700">Home</a></li>
+
+    <li class="group relative"><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg dark:bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 bg-orange-700">Portfolio</a>
+<ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border bg-white dark:bg-black p-2 shadow sm:group-hover:block sm:group-focus-within:block">
+<li><a href="1-webwiz.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">WebWiz</a>
+</li>
+<li><a href="2-serverbeheer.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Serverbeheer</a>
+</li>
+<li><a href="3-applicatie.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Applicatie maken</a>
+</li>
+<li><a href="project4.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Project 4 komt eraan</a></li>
+<li><a href="project5.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Project 5 komt eraan</a></li>
+<li><a href="project6.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Project 6 komt eraan</a></li>
+</ul></li>
+
+<li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg dark:bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 bg-orange-700" >Contact</a></li>
+
 <li><button type="button" id="modus-knop" class="flex h-12 w-12 items-center justify-center self-end rounded-full cursor-pointer bg-black text-white dark:bg-white dark:text-black"><svg id="maan-icoon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6 block dark:hidden"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" /></svg><svg id="zon-icoon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden h-6 w-6 dark:block"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
 </svg></button></li>
 </ul></nav></header>
 
 <div class="grid gap-4 py-4 lg:grid-cols-4">
         <main class="md:col-span-3">
-            <section>
-                <article>
-                    <section class="bg-[url('./images/bg-home.webp')] bg-cover bg-center bg-gray-400 bg-blend-multiply px-16 py-40 text-center rounded-lg" alt="background home">
-                    <h1 class="text-4xl font-bold text-white">Jaak Aguinaga</h1>
-                    <p class="text-white">Student systeem- en netwerkbeheer</p>
-                </article>
-            </section>
-<br><br><br><br><br><br><br><br><br><br>
-            <div class="flex flex-col gap-4 max-w-2xl space-y-4 mt-2">
-                     <figure class="max-w-8xl">
-<img src="images/profiel.jpg" alt="profiel foto" width="1200" height="800" class="size-60 object-cover rounded-full"/> <figcaption class="mt-2 text-sm mb-4 text-orange-200">Aguinaga Jaak</figcaption>
-
-</figure>
-            <p>Mijn naam is Jaak en ik ben een beginnende IT-student met een grote interesse in technologie en computers. Ik leer momenteel de basis van programmeren, netwerken en softwareontwikkeling en werk graag aan praktische opdrachten om mijn vaardigheden te verbeteren.
-            Ik ben gemotiveerd om nieuwe technologieën te ontdekken, problemen op te lossen en mezelf voortdurend verder te ontwikkelen binnen de IT-sector. Mijn doel is om stap voor stap meer ervaring op te bouwen en uit te groeien tot een betrouwbare IT-professional.
+<article>
+<section class="bg-[url('./images/bg-home.webp')] bg-cover bg-center bg-gray-400 bg-blend-multiply px-16 py-40 text-center rounded-lg">
+<h1 class="text-4xl font-bold text-white">Jaak Aguinaga</h1>
+<p class="text-white">Student systeem- en netwerkbeheer</p></section></article><p class="text-xs">Bron: pexels</p>
+<br>
+            <div class="grid gap-8 py-4 mt-2 lg:grid-cols-2">
+            <div>         
+            <p>Mijn naam is Jaak en ik ben een enthousiaste beginnende IT-student met een grote interesse in technologie, computers en alles wat met digitale systemen te maken heeft. Van jongs af aan was ik nieuwsgierig naar hoe technologie werkt en hoe computers complexe taken kunnen uitvoeren. Daarom heb ik ervoor gekozen om mij verder te ontwikkelen binnen de IT-sector. Momenteel leer ik de basisprincipes van programmeren, netwerken en softwareontwikkeling. Door middel van praktische opdrachten, projecten en oefeningen bouw ik stap voor stap mijn kennis en vaardigheden op. Ik vind het motiverend om nieuwe technologieën te ontdekken, technische problemen op te lossen en voortdurend bij te leren. Mijn doel is om steeds meer ervaring op te doen en uiteindelijk uit te groeien tot een betrouwbare en deskundige IT-professional.
             <br><br>
-            Tijdens dit traject ontwikkel ik zowel technische als professionele vaardigheden die nodig zijn om systemen en netwerken te ontwerpen, beheren, beveiligen en optimaliseren. Ik leer werken met verschillende besturingssystemen, waaronder Linux en Windows Server, waarbij ik systemen installeer, configureer en beheer. Daarnaast verdiep ik mij in computerhardware, virtualisatie, automatisatie, monitoring en troubleshooting. Op netwerkvlak leer ik hoe IPv4- en IPv6-netwerken functioneren, hoe routers en switches worden geconfigureerd en hoe veilige, schaalbare en betrouwbare netwerkomgevingen worden opgebouwd.
+            Tijdens mijn opleiding ontwikkel ik zowel technische als professionele vaardigheden die noodzakelijk zijn voor het ontwerpen, beheren, beveiligen en optimaliseren van systemen en netwerken. Ik leer werken met verschillende besturingssystemen, waaronder Linux en Windows Server. Daarbij houd ik mij bezig met het installeren, configureren en beheren van systemen. Daarnaast verdiep ik mij in onderwerpen zoals computerhardware, virtualisatie, automatisering, monitoring en troubleshooting. Op netwerkvlak leer ik hoe IPv4- en IPv6-netwerken functioneren, hoe routers, switches en andere netwerkapparaten worden geconfigureerd en hoe veilige, stabiele en schaalbare netwerkomgevingen worden opgebouwd.
            <br><br>
-            Ook programmeervaardigheden komen uitgebreid aan bod. Ik leer programmeerlogica toepassen en infrastructuurtaken automatiseren met scripting. Daarbij ontwikkel ik vaardigheden zoals debugging, testing, versiebeheer en het schrijven van kwalitatieve en onderhoudbare code. Verder maak ik kennis met webtechnologieën en databanken. Ik leer websites ontwikkelen met HTML, CSS en JavaScript en werk met relationele databanken en SQL om gegevens efficiënt te beheren en te verwerken. Een belangrijk onderdeel van de opleiding is cybersecurity. Hierbij verdiep ik mij in onderwerpen zoals authenticatie, autorisatie, cryptografie, firewalls, beveiligingscontroles en het detecteren en beperken van veiligheidsrisico's.
+            Ook programmeervaardigheden vormen een belangrijk onderdeel van mijn opleiding. Ik leer programmeerlogica toepassen en infrastructuurtaken automatiseren met behulp van scripting. Daarbij ontwikkel ik vaardigheden zoals debugging, testing, versiebeheer en het schrijven van kwalitatieve, overzichtelijke en onderhoudbare code. Verder maak ik kennis met webtechnologieën en databanken. Ik leer websites ontwikkelen met HTML, CSS en JavaScript en werk met relationele databanken en SQL om gegevens efficiënt op te slaan, beheren en verwerken. Cybersecurity speelt eveneens een belangrijke rol binnen mijn opleiding. Ik verdiep mij in onderwerpen zoals authenticatie, autorisatie, cryptografie, firewalls, beveiligingscontroles en het detecteren en beperken van veiligheidsrisico's. Hierdoor krijg ik inzicht in het beschermen van systemen, netwerken en gegevens tegen bedreigingen.
             <br><br>
-            Naast technische kennis werk ik ook aan professionele competenties. Ik leer projectmatig werken, plannen, documenteren, rapporteren, presenteren en samenwerken in teamverband. Tijdens Learn@Work en werkplekleren doe ik praktijkervaring op in een professionele omgeving, waar ik gebruikers ondersteun, systemen beheer, procedures toepas, feedback verwerk en mijn professionele houding verder ontwikkel. Doorheen dit traject wil ik uitgroeien tot een veelzijdige systeem- en netwerkbeheerder die technische expertise combineert met sterke communicatie-, samenwerkings- en probleemoplossende vaardigheden.</p>
-            </div>
-        </main>
+            Naast technische kennis werk ik ook actief aan professionele competenties. Ik leer projectmatig werken, plannen, documenteren, rapporteren, presenteren en samenwerken in teamverband. Tijdens Learn@Work en werkplekleren doe ik waardevolle praktijkervaring op binnen een professionele omgeving. Hier ondersteun ik gebruikers, beheer ik systemen, volg ik procedures op, leer ik omgaan met feedback en ontwikkel ik mijn professionele houding. Doorheen dit traject wil ik uitgroeien tot een veelzijdige systeem- en netwerkbeheerder die technische expertise combineert met sterke communicatie-, samenwerkings- en probleemoplossende vaardigheden. Daarmee wil ik een waardevolle bijdrage leveren aan organisaties en blijven groeien binnen de voortdurend evoluerende wereld van IT.
+            </p></div>
 
-        <aside><h2>Links naar projecten</h2>
+<figure class="flex flex-col items-center">
+<img src="images/profiel.webp" alt="profiel van Jaak" width="1200" height="800" class="size-60 object-cover rounded-full"/> <figcaption class="mt-2 text-sm mb-4">Aguinaga Jaak</figcaption></figure></div>
+</main>
+
+        <aside><h2>links naar projecten</h2>
 <p id="melding2" role="status" class="mt-4">Even geduld…</p>
+<noscript>
+<p>Mijn projecten:</p>
+<ul class="mt-2 list-disc pl-6">
+<li><a href="1-webwiz.html" class="text-blue-700 underline dark:text-blue-
+300">WebWiz</a></li>
+<li><a href="2-serverbeheer.html" class="text-blue-700 underline dark:text-
+blue-300">Serverbeheer</a></li>
+<li><a href="3-applicatie.html" class="text-blue-700 underline dark:text-
+blue-300">Applicatie maken</a></li>
+<li><a href="project4.html" class="text-blue-700 underline dark:text-blue-
+300">Project 4</a></li>
+<li><a href="project5.html" class="text-blue-700 underline dark:text-blue-
+300">Project 5</a></li>
+<li><a href="project6.html" class="text-blue-700 underline dark:text-blue-
+300">Project 6</a></li>
+</ul>
+</noscript>
 <div id="lijst2" class="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
 <template id="sjabloon2">
 <article class="rounded-lg border p-4">
     <h3 class="font-bold" data-veld="naam"></h3>
     <h4 class="mt-2 text-lg font-bold" data-veld="titel"></h4>
-    <a data-veld="link" href="#" class="cursor-pointer underline mt-3 inline-block text-orange-100 hover:text-orange-600 text-sm"></a>
+    <a data-veld="link" href="#" class="cursor-pointer underline mt-3 inline-block dark:text-orange-100 text-orange-400 hover:text-orange-600 text-sm"></a>
 </article>
 </template></div>
         </aside></div>

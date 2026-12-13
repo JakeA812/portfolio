@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaak Aguinaga — portfolio van een student systeem- en netwerkbeheer - Project 2</title>
+    <meta name="description" content="Portfolio van Jaak Aguinaga, student systeem- en netwerkbeheer. Bekijk mijn projecten en neem contact op.">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:site_name" content="Jaak Aguinaga">
+<meta property="og:title" content="Jaak Aguinafa — portfolio van een student systeem- en netwerkbeheer">
+<meta property="og:description" content="Bekijk mijn projecten rond webservers, netwerken en websites, en neem contact op voor een stage.">
+<meta property="og:url" content="https://jaak-aguinaga.netlify.app/2-serverbeheer.html">
+<meta property="og:image" content="https://jaak-aguinaga.netlify.app/images/opengraph.jpg">
+<meta property="og:image:alt" content="Jaak Aguinaga, student systeem- en netwerkbeheer, Home afbeelding">
+<meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.css">  
+<link rel="stylesheet" href="css/style.css"/>
+<script defer src="js/shortcuts.js"></script>
+<script defer src="js/script.js"></script>
+<script defer src="js/menu.js"></script>
+<link rel="canonical" href="https://jaak-aguinaga.netlify.app/2-serverbeheer.html">
+
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="images/favicon.png" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#fe672c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+@custom-variant dark (&:where(.dark, .dark *));
+@layer base {
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }}
+</style>
+<script defer src="js/dark-mode.js"></script>
+
+<script type="application/ld+json">
+{"@context": "https://schema.org",
+"@type": "CreativeWork",
+"name": "Serverbeheer",
+"description": "In dit project heb ik een oude laptop omgebouwd tot een Ubuntu-server waarop SSH en Docker zijn geïnstalleerd. Zo kon ik mijn kennis van serverbeheer en Linux in de praktijk toepassen en ervaring opdoen met het beheren en monitoren van projecten.",
+"url": "https://jaak-aguinaga.netlify.app/2-serverbeheer.html",
+"image": "https://jaak-aguinaga.netlify.app/images/server-laptop.jpg",
+"inLanguage": "nl-BE",
+"author": {
+"@type": "Person",
+"name": "Jaak Aguinaga",
+"url": "https://jaak-aguinaga.netlify.app/"}}
+</script>
+</head>
+<body class="max-w-8xl mx-auto px-8 py-4 mb-4 bg-white text-[#FF4500] dark:bg-[#242020] dark:text-orange-300">
+
+<a href="index.html" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar Home</a>
+<a href="portfolio.html" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar Portfolio</a>
+    <a href="contact.html" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">Ga naar Contact</a>
+
+    <header class="flex flex-wrap gap-3 justify-between flex-row items-center py-4 border-b">
+<a href="index.html" class="flex items-center gap-3">
+    <img src="images/favicon.png" alt="Logo" width="1200" height="800" class="h-10 w-auto rounded-full">
+    <span class="text-xl font-bold">Jaak Aguinaga</span></a>
+         <input type="checkbox" id="menu-knop" class="peer sr-only" />
+<label for="menu-knop" class="cursor-pointer rounded-lg bg-orange-700 border border-orange-700 text-white px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+        <nav class="hidden w-full peer-checked:block md:block md:w-auto">
+        <ul class="flex flex-col items-end gap-2 md:flex-row md:gap-2"><li><a href="index.html" class="inline-flex items-center gap-2 rounded-lg dark:bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 bg-orange-700">Home</a></li>
+
+    <li class="group relative"><a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg dark:bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 bg-orange-700">Portfolio</a>
+<ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border bg-white dark:bg-black p-2 shadow sm:group-hover:block sm:group-focus-within:block">
+<li><a href="1-webwiz.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">WebWiz</a>
+</li>
+<li><a href="2-serverbeheer.html" aria-current="page" class="block rounded px-3 py-2 bg-gray-100 dark:bg-[#242020]">Serverbeheer</a>
+</li>
+<li><a href="3-applicatie.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Applicatie maken</a>
+</li>
+<li><a href="project4.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Project 4 komt eraan</a></li>
+<li><a href="project5.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Project 5 komt eraan</a></li>
+<li><a href="project6.html" class="block rounded px-3 py-2 hover:bg-gray-100 dark:hover:bg-[#242020]">Project 6 komt eraan</a></li>
+</ul></li>
+
+<li><a href="contact.html" class="inline-flex items-center gap-2 rounded-lg dark:bg-orange-500 px-4 py-2 text-white hover:bg-orange-300 bg-orange-700" >Contact</a></li>
+
+<li><button type="button" id="modus-knop" class="flex h-12 w-12 items-center justify-center self-end rounded-full cursor-pointer bg-black text-white dark:bg-white dark:text-black"><svg id="maan-icoon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="h-6 w-6 block dark:hidden"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" /></svg><svg id="zon-icoon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden h-6 w-6 dark:block"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+</svg></button></li>
+</ul></nav></header>
+
+<div class="grid gap-4 lg:grid-cols-4">
+        <main class="md:col-span-3">
+<section class="max-w-2xl"><h1 class="mb-4 mt-4 text-2xl font-bold">Project 2: Serverbeheer</h1>
+<article class="overflow-hidden rounded-lg border shadow-sm bg-orange-700 dark:bg-orange-400">
+<img src="images/server-laptop.webp" alt="Laptop met terminalvenster en servercommando's die het beheer en de configuratie van een Linux-server weergeven." width="1200" height="800" class="aspect-video w-full object-cover"/>
+<div class="p-2"><h2 class="mb-1 text-xl text-white font-semibold">Project 2</h2>
+<p class="leading-relaxed text-white">Serverbeheer (Bron: pexels)</p>
+</div></article></section>
+
+<div class="flex flex-col max-w-2xl space-y-4 mt-4"><p>
+    Voor dit project wilde ik de kennis en vaardigheden die ik heb opgedaan tijdens de vakken Besturingssystemen en Serverbeheer in de praktijk toepassen. Daarom heb ik een oude laptop die ik niet meer gebruikte een tweede leven gegeven door deze om te vormen tot een server.
+<br><br>
+Op deze laptop installeerde ik Ubuntu Server en configureerde ik de basisinstellingen zodat de server correct kon functioneren. Daarnaast installeerde ik SSH, waardoor ik de server vanaf mijn huidige laptop op afstand kan beheren via de terminal. Ook installeerde ik Docker, zodat ik andere projecten in containers kan uitvoeren en beheren. Hierdoor kan ik verschillende toepassingen gescheiden van elkaar draaien, wat het beheer eenvoudiger en overzichtelijker maakt.
+<br><br>
+Aangezien dit de eerste keer was dat ik een server installeerde en configureerde, kwam ik ook enkele uitdagingen tegen. Een van de grootste moeilijkheden was het correct instellen van de wifi-verbinding op de server. Daarnaast moest ik mij verdiepen in het installatieproces van Ubuntu Server en leren hoe ik problemen zelfstandig kon onderzoeken en oplossen. Hoewel dit soms tijd in beslag nam, heeft het mij veel bijgeleerd over Linux, netwerken en serverbeheer.
+<br><br>
+Naast het hosten van andere projecten, zie hiervoor naar mijn andere projecten, gebruik ik de server ook om deze toepassingen te monitoren en hun werking op te volgen. Hierdoor krijg ik meer inzicht in de prestaties en beschikbaarheid van de verschillende diensten. Dit project gaf mij de mogelijkheid om de theorie uit de lessen om te zetten naar een realistische praktijkopstelling. Door zelf te experimenteren met Ubuntu Server, SSH en Docker heb ik niet alleen mijn technische kennis vergroot, maar ook mijn probleemoplossend vermogen verder ontwikkeld.
+</p></div>
+<br>
+<p>Klik <a href="portfolio.html" class="underline dark:text-orange-100 text-orange-400 hover:text-orange-600">hier</a> om terug te gaan naar mijn portfolio</p>
+        </main>
+
+        <aside><h3 class="mt-4">links naar projecten</h3>
+<p id="melding2" role="status" class="mt-4">Even geduld…</p>
+<noscript>
+<p>Mijn projecten:</p>
+<ul class="mt-2 list-disc pl-6">
+<li><a href="1-webwiz.html" class="text-blue-700 underline dark:text-blue-
+300">WebWiz</a></li>
+<li><a href="2-serverbeheer.html" class="text-blue-700 underline dark:text-
+blue-300">Serverbeheer</a></li>
+<li><a href="3-applicatie.html" class="text-blue-700 underline dark:text-
+blue-300">Applicatie maken</a></li>
+<li><a href="project4.html" class="text-blue-700 underline dark:text-blue-
+300">Project 4</a></li>
+<li><a href="project5.html" class="text-blue-700 underline dark:text-blue-
+300">Project 5</a></li>
+<li><a href="project6.html" class="text-blue-700 underline dark:text-blue-
+300">Project 6</a></li>
+</ul>
+</noscript>
+<div id="lijst2" class="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
+<template id="sjabloon2">
+<article class="rounded-lg border p-4">
+    <h4 class="font-bold" data-veld="naam"></h4>
+    <h5 class="mt-2 text-lg font-bold" data-veld="titel"></h5>
+    <a data-veld="link" href="#" class="cursor-pointer underline mt-3 inline-block dark:text-orange-100 text-orange-400 hover:text-orange-600 text-sm"></a>
+</article>
+</template></div>
+        </aside></div>
+
+<footer class="border-t py-4 text-sm mt-4"><p><small>&copy; <span data-jaar></span> Jaak Aguinaga — student systeem- en netwerkbeheer</small></p></footer>
+</body>
+</html>
